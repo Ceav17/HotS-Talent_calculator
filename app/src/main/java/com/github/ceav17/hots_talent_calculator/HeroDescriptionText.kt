@@ -201,6 +201,20 @@ internal fun heroDescriptionText(heroId: String, entryId: String, description: S
                 }
                 if (bonuses.isNotEmpty()) phrases(Color(0xFF00D58E), *bonuses)
 
+                val marker = when (entryId) {
+                    "void_adept" -> "Shadow Mark."
+                    "anchored_core" -> "Ritual Radius"
+                    "cold_feet" -> "Shadow Mark Duration"
+                    "void_acolyte" -> "Void Volley."
+                    "dark_heart_s_protection" -> "second."
+                    "fractured_reality" -> "Projectile Damage"
+                    else -> null
+                }
+                if (marker != null) {
+                    val i = description.indexOf(marker)
+                    if (i >= 0) requestLineBreak(i + marker.length, count = 2)
+                }
+
                 // Include HDP's scaling values and singular "Void Minion loses" variant.
                 val notes = listOf(
                     "Stack loss will never cause the Hero to fall below a quest reward threshold\\.",

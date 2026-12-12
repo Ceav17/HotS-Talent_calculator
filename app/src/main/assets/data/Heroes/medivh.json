@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T17:15:00.668259+00:00",
+  "updated_at": "2026-12-12T11:57:20.325243+00:00",
   "hero": {
     "id": "medivh",
     "name": "Medivh",
@@ -12,7 +12,7 @@
     {
       "id": "arcane_rift_0b63257a51",
       "name": "Arcane Rift",
-      "description": "Mana: 50 Cooldown: 7 seconds Launch a rift that deals 185 (+4% per level) damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.  Quest: Hit 40 enemy Heroes with Arcane Rift without dying.  Reward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second.",
+      "description": "Mana: 50 Cooldown: 7 seconds Launch a rift that deals 200 (+4% per level) damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.  Quest: Hit 40 enemy Heroes with Arcane Rift without dying.  Reward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second.",
       "icon": "Heroes/medivh/abilities/storm_ui_icon_medivh_arcanemissile.png",
       "hotkey": "Q",
       "ability_type": "Q",
@@ -29,7 +29,7 @@
     {
       "id": "force_of_will_128d0015db",
       "name": "Force of Will",
-      "description": "Mana: 60 Cooldown: 8 seconds Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed.",
+      "description": "Mana: 60 Cooldown: 7.5 seconds Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed.",
       "icon": "Heroes/medivh/abilities/storm_ui_icon_medivh_forceofwill.png",
       "hotkey": "W",
       "ability_type": "W",
@@ -252,7 +252,7 @@
     {
       "id": "arcane_rift_b38f71b31a",
       "name": "Arcane Rift",
-      "description": "Mana: 50 Cooldown: 7 seconds Launch a rift that deals 185 (+4% per level) damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.  Quest: Hit 40 enemy Heroes with Arcane Rift without dying.  Reward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second.",
+      "description": "Mana: 50 Cooldown: 7 seconds Launch a rift that deals 200 (+4% per level) damage to enemies in its path. If an enemy Hero is hit, reduce its cooldown by 5 seconds and refund 50 Mana.  Quest: Hit 40 enemy Heroes with Arcane Rift without dying.  Reward: Permanently increase the damage dealt by 75 and cooldown reduction for hitting a Hero by 1 second.",
       "icon": "Heroes/medivh/abilities/storm_ui_icon_medivh_arcanemissile.png",
       "hotkey": "Q",
       "ability_type": "Q",
@@ -269,7 +269,7 @@
     {
       "id": "force_of_will_e1fb6f38cd",
       "name": "Force of Will",
-      "description": "Mana: 60 Cooldown: 8 seconds Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed.",
+      "description": "Mana: 60 Cooldown: 7.5 seconds Protect an allied Hero from all damage for 1.5 seconds. Upon expiration, Force of Will heals the target for 20% of the damage it absorbed.",
       "icon": "Heroes/medivh/abilities/storm_ui_icon_medivh_forceofwill.png",
       "hotkey": "W",
       "ability_type": "W",

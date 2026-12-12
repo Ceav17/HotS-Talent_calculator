@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T17:15:00.668259+00:00",
+  "updated_at": "2026-12-12T11:57:20.325243+00:00",
   "hero": {
     "id": "gazlowe",
     "name": "Gazlowe",
@@ -527,7 +527,7 @@
         {
           "id": "bomb_toss",
           "name": "Bomb Toss",
-          "description": "Xplodium Charge cooldown is reduced by 3 seconds and launches 2 more bombs when it detonates.",
+          "description": "Xplodium Charge cooldown is reduced by 2 seconds and launches 2 more bombs when it detonates.",
           "icon": "Heroes/gazlowe/talents/storm_ui_icon_gazlowe_explodiumcharge.png",
           "position": 4,
           "hotkey": "E",

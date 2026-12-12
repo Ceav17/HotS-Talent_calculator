@@ -68,6 +68,10 @@ Requires Android 10 or later.
   <img src="assets/badge_obtainium.png" alt="Get it on Obtainium" width="360">
 </a>
 
+#### Automatic updates (Android 12+)
+
+You can use [Obtainium](https://github.com/ImranR98/Obtainium) to check for updates and install them in the background. For more reliable silent installations, set up [Shizuku](https://github.com/RikkaApps/Shizuku) and select it as Obtainium’s installer. Enable background updates in Obtainium’s settings. Setup and behavior may vary depending on your device and Android version.
+
 ## Credits and acknowledgments
 
 Thanks to Johanna Faries, James Yen and the entire Heroes of the Storm team, as well as Blizzard Entertainment, for bringing new content to the Nexus and continuing to support the game.

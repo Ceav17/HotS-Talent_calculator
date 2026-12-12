@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T17:15:00.668259+00:00",
+  "updated_at": "2026-12-12T11:57:20.325243+00:00",
   "hero": {
     "id": "xalatath",
     "name": "Xal'atath",
@@ -257,7 +257,7 @@
         {
           "id": "cold_feet",
           "name": "Cold Feet",
-          "description": "+2s Shadow Mark Duration  Heroes afflicted by Shadow Mark have their Movement Speed reduced by 25%.",
+          "description": "+2s Shadow Mark Duration  Heroes afflicted by Shadow Mark have their Movement Speed reduced by 25% for 4 seconds.",
           "icon": "Heroes/xalatath/talents/storm_ui_icon_xalatath_q_shadowmark.png",
           "position": 1,
           "hotkey": "Q",
